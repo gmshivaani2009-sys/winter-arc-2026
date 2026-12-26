@@ -18,4 +18,9 @@ elif average >= 50:
     grade = "B"
 else:
     grade = "Fail"
-    
+    # Part 3: Output
+print("\nStudent Mark Report")
+print("Name:", name)
+print("Total:", total)
+print("Average:", average)
+print("Grade:", grade)
